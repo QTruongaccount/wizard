@@ -1,11 +1,13 @@
 {
-    "ma":  727,
-    "ban":  "7.0.6",
-    "apk":  "https://github.com/QTruongaccount/wizard/releases/download/v7.0.6/HyperOS_Wizard_7.0.6.apk",
-    "bytes":  208813525,
-    "sha256":  "949b2968e94f2060b56daa4bf049e28ecb7b402f3624ecaa3f4a553a974ce3b6",
-    "ngay":  "26/12/2026",
+    "ma":  728,
+    "ban":  "7.0.7",
+    "apk":  "https://github.com/QTruongaccount/wizard/releases/download/v7.0.7/HyperOS_Wizard_7.0.7.apk",
+    "bytes":  208814415,
+    "sha256":  "1dbe401681b7df7176d72aa42ab3a16b503dcac0c35b60f87d7c7513f940096d",
+    "ngay":  "27/12/2026",
     "thay_doi":  [
-                     "Bản công khai đầu tiên của HyperOS Wizard"
+                     "Bật Tùy chọn nhà phát triển xong, app mở luôn trang Wireless debugging",
+                     "Ghép đôi Shizuku còn 2 bước, không cần bấm Bật thông báo kết nối",
+                     "Máy đã Forget ghép đôi thì bấm Kết nối lại, app báo ngay để ghép đôi lại"
                  ]
 }
