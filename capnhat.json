@@ -1,13 +1,13 @@
 {
-    "ma":  730,
-    "ban":  "7.0.9",
-    "apk":  "https://github.com/QTruongaccount/wizard/releases/download/v7.0.9/HyperOS_Wizard_7.0.9.apk",
-    "bytes":  208837591,
-    "sha256":  "ece8363be05a81a7b77bea895d40ed16ae01cfe4d43abdfd3c674d542dd2eec8",
-    "ngay":  "27/12/2026",
+    "ma":  731,
+    "ban":  "7.1.0",
+    "apk":  "https://github.com/QTruongaccount/wizard/releases/download/v7.1.0/HyperOS_Wizard_7.1.0.apk",
+    "bytes":  205104854,
+    "sha256":  "7b216f4fbcbdbfefa42dc28bbc1c9bc35ad3aa36a9ef8192fd5e7bb09c3b9d3b",
+    "ngay":  "28/12/2026",
     "thay_doi":  [
-                     "Theme có Màn hình luôn bật không còn kẹt ở 95% dù đã áp dụng xong",
-                     "ADB bị ngắt lúc tắt màn hình thì app báo đúng và tự kết nối lại",
-                     "Theme Việt Hoá dịch thêm các câu mở khóa và thông báo sạc ở màn hình khóa"
+                     "Theme Việt Hoá OS 3-4, Leica Vibrant và Máy Gập có trung tâm điều khiển và thẻ thông báo kiểu kính viền sáng",
+                     "Dịch hộp thoại xóa bộ hình nền ở Cá nhân hóa",
+                     "Bỏ các theme có Liquid Glass"
                  ]
 }
