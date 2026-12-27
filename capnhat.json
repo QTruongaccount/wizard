@@ -1,13 +1,11 @@
 {
-    "ma":  728,
-    "ban":  "7.0.7",
-    "apk":  "https://github.com/QTruongaccount/wizard/releases/download/v7.0.7/HyperOS_Wizard_7.0.7.apk",
-    "bytes":  208814415,
-    "sha256":  "1dbe401681b7df7176d72aa42ab3a16b503dcac0c35b60f87d7c7513f940096d",
+    "ma":  729,
+    "ban":  "7.0.8",
+    "apk":  "https://github.com/QTruongaccount/wizard/releases/download/v7.0.8/HyperOS_Wizard_7.0.8.apk",
+    "bytes":  208814392,
+    "sha256":  "425701fbdb42f3c4f5141160cb33da5ca1e42a70b0674f04e05338fa8e62a55b",
     "ngay":  "27/12/2026",
     "thay_doi":  [
-                     "Bật Tùy chọn nhà phát triển xong, app mở luôn trang Wireless debugging",
-                     "Ghép đôi Shizuku còn 2 bước, không cần bấm Bật thông báo kết nối",
-                     "Máy đã Forget ghép đôi thì bấm Kết nối lại, app báo ngay để ghép đôi lại"
+                     "Nạp được theme nặng hơn, mỗi tệp trong theme tới 300 MB"
                  ]
 }
