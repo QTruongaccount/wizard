@@ -1,11 +1,13 @@
 {
-    "ma":  729,
-    "ban":  "7.0.8",
-    "apk":  "https://github.com/QTruongaccount/wizard/releases/download/v7.0.8/HyperOS_Wizard_7.0.8.apk",
-    "bytes":  208814392,
-    "sha256":  "425701fbdb42f3c4f5141160cb33da5ca1e42a70b0674f04e05338fa8e62a55b",
+    "ma":  730,
+    "ban":  "7.0.9",
+    "apk":  "https://github.com/QTruongaccount/wizard/releases/download/v7.0.9/HyperOS_Wizard_7.0.9.apk",
+    "bytes":  208837591,
+    "sha256":  "ece8363be05a81a7b77bea895d40ed16ae01cfe4d43abdfd3c674d542dd2eec8",
     "ngay":  "27/12/2026",
     "thay_doi":  [
-                     "Nạp được theme nặng hơn, mỗi tệp trong theme tới 300 MB"
+                     "Theme có Màn hình luôn bật không còn kẹt ở 95% dù đã áp dụng xong",
+                     "ADB bị ngắt lúc tắt màn hình thì app báo đúng và tự kết nối lại",
+                     "Theme Việt Hoá dịch thêm các câu mở khóa và thông báo sạc ở màn hình khóa"
                  ]
 }
