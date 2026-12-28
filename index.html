@@ -68,22 +68,8 @@ h1 small{display:block;margin-top:14px;font-size:clamp(17px,4.6vw,22px);line-hei
 .file small{color:var(--daySub);font-size:14px}
 .file i{font-style:normal;grid-column:1/-1;margin-top:12px;text-align:center;font-weight:600;border-radius:20px;padding:9px;background:var(--leaf);color:var(--ink)}
 
-/* Xem trong app */
-.look{padding-block:64px}
-.view{display:grid;gap:26px;margin-top:28px}
-.tabs{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding:4px 20px;scroll-snap-type:x proximity}
-.tabs::-webkit-scrollbar{display:none}
-.tabs button{flex:none;scroll-snap-align:center;display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 20px 10px 14px;border:0;border-radius:26px;background:rgba(198,205,242,.12);color:var(--text);font:600 17px/1.3 GSF,system-ui,sans-serif;text-align:left;cursor:pointer}
-.tabs svg{width:26px;height:26px;flex:none;fill:var(--leaf)}
-.tabs button[aria-selected=true]{background:var(--leaf);color:var(--ink)}
-.tabs button[aria-selected=true] svg{fill:var(--ink)}
-.tabs small{display:none}
-.show{display:grid;gap:22px;justify-items:center}
-.show .phone{width:min(300px,82vw)}
-.show>p{color:var(--sub);text-align:center;max-width:36ch;min-height:3.1em}
-
 /* Máy dùng được */
-.fit{padding-block:8px 64px}
+.fit{padding-block:64px}
 .fit ul{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:end;text-align:center}
 .fit svg{height:120px;width:100%;overflow:visible}
 .fit b{display:block;font-weight:600;margin-top:14px;line-height:1.3}
@@ -116,15 +102,7 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + env(safe-
   .steps{grid-template-columns:repeat(2,1fr);gap:44px 28px}
   .steps .pic{height:300px}
   .steps .pic>img{max-height:250px}
-  .look{padding-block:92px}
-  .view{grid-template-columns:1fr 1fr;align-items:center;gap:56px}
-  .tabs{display:grid;gap:8px;overflow:visible;margin:0;padding:0}
-  .tabs button{border-radius:24px;padding:16px 22px;gap:18px;width:100%}
-  .tabs small{display:block;font-weight:400;font-size:15px;color:var(--sub);margin-top:2px}
-  .tabs button[aria-selected=true] small{color:var(--ink)}
-  .show>p{display:none}
-  .show .phone{width:320px}
-  .fit{padding-block:0 92px}
+  .fit{padding-block:92px}
   .fit svg{height:170px}
   .two{grid-template-columns:1fr 1.6fr;gap:40px}
   .hero{column-gap:56px}
@@ -166,20 +144,6 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + env(safe-
   </ol>
 </div></section>
 
-<section class="look"><div class="wrap">
-  <h2>Xem thử trong app</h2>
-  <div class="view">
-    <div class="tabs" role="tablist" aria-label="Các phần của app">
-      <button role="tab" type="button" aria-selected="true" data-i="mtz"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0 0 18c.83 0 1.5-.67 1.5-1.5 0-.39-.15-.74-.39-1.01-.23-.26-.38-.61-.38-.99 0-.83.67-1.5 1.5-1.5H16a5 5 0 0 0 5-5c0-4.42-4.03-8-9-8zm-5.5 9a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm3-4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm5 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3zm3 4a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3z"/></svg><span>Theme Việt hóa<small>Chọn theme, app tự nạp và áp dụng</small></span></button>
-      <button role="tab" type="button" aria-selected="false" data-i="setedit"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.92 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a8.24 8.24 0 0 1 0-4h3.38a16.5 16.5 0 0 0 0 4H4.26zm.82 2h2.95c.32 1.25.78 2.45 1.38 3.56A7.99 7.99 0 0 1 5.08 16zm2.95-8H5.08a7.99 7.99 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.03 8zM12 19.96A14.1 14.1 0 0 1 10.09 16h3.82A14.1 14.1 0 0 1 12 19.96zM14.34 14H9.66a14.7 14.7 0 0 1 0-4h4.68a14.6 14.6 0 0 1 0 4zm.25 5.56c.6-1.11 1.06-2.31 1.38-3.56h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14a16.5 16.5 0 0 0 0-4h3.38a8.24 8.24 0 0 1 0 4h-3.38z"/></svg><span>Ngôn ngữ máy<small>Đổi cả hệ thống sang tiếng Việt</small></span></button>
-      <button role="tab" type="button" aria-selected="false" data-i="arabfix"><svg viewBox="0 0 24 24"><path d="m12.87 15.07-2.54-2.51.03-.03A17.52 17.52 0 0 0 14.07 6H17V4h-7V2H8v2H1v2h11.17A15.7 15.7 0 0 1 9 11.35 15.3 15.3 0 0 1 6.69 8h-2a17.6 17.6 0 0 0 2.98 4.56l-5.09 5.02L4 19l5-5 3.11 3.11.76-2.04zM18.5 10h-2L12 22h2l1.12-3h4.75L21 22h2l-4.5-12zm-2.62 7 1.62-4.33L19.12 17h-3.24z"/></svg><span>Sửa chữ Ả Rập<small>Cho Thư viện và Thời tiết</small></span></button>
-      <button role="tab" type="button" aria-selected="false" data-i="notifix"><svg viewBox="0 0 24 24"><path d="M12 22a2 2 0 0 0 2-2h-4a2 2 0 0 0 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4a1.5 1.5 0 0 0-3 0v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg><span>Thông báo đúng giờ<small>Giữ kết nối để tin nhắn không tới trễ</small></span></button>
-      <button role="tab" type="button" aria-selected="false" data-i="tienich"><svg viewBox="0 0 24 24"><path d="M13 13v8h8v-8h-8zM3 21h8v-8H3v8zM3 3v8h8V3H3zm13.66-1.31L11 7.34 16.66 13l5.66-5.66-5.66-5.65z"/></svg><span>Tiện ích<small>Một lần nhấn, gọi AI, màn hình phụ mặt lưng</small></span></button>
-    </div>
-    <div class="show"><div class="phone"><img id="scr" src="anh/app_mtz.webp" width="600" height="1298" alt="Màn hình Theme Việt hóa" loading="lazy"></div><p id="cap" aria-live="polite">Chọn theme, app tự nạp và áp dụng</p></div>
-  </div>
-</div></section>
-
 <section class="fit"><div class="wrap">
   <h2>Dùng cho máy Xiaomi, Redmi, POCO</h2>
   <ul>
@@ -212,17 +176,6 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + env(safe-
 
 <script>
 const $=id=>document.getElementById(id);
-// Xem thử trong app: bấm mục nào hiện màn hình đó.
-const tabs=[...document.querySelectorAll('.tabs button')];
-function pick(b){
-  tabs.forEach(t=>{const on=t===b;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1});
-  $('scr').src='anh/app_'+b.dataset.i+'.webp';
-  $('scr').alt='Màn hình '+b.querySelector('span').firstChild.textContent;
-  $('cap').textContent=b.querySelector('small').textContent;
-  const row=b.parentNode;if(row.scrollWidth>row.clientWidth)row.scrollTo({left:b.offsetLeft-(row.clientWidth-b.offsetWidth)/2,behavior:'smooth'});
-}
-tabs.forEach((b,i)=>{b.tabIndex=i?-1:0;b.onclick=()=>pick(b);b.onkeydown=e=>{const d={ArrowDown:1,ArrowRight:1,ArrowUp:-1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();const n=tabs[(i+d+tabs.length)%tabs.length];n.focus({preventScroll:true});pick(n)}}});
-
 // Bản mới nhất: đọc capnhat.json, cùng tệp mà app đọc.
 const label=t=>$('get').querySelector('span').textContent=t;
 fetch('capnhat.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(b=>{
