@@ -1,13 +1,21 @@
 {
-    "ma":  731,
-    "ban":  "7.1.0",
-    "apk":  "https://github.com/QTruongaccount/wizard/releases/download/v7.1.0/HyperOS_Wizard_7.1.0.apk",
-    "bytes":  205104854,
-    "sha256":  "7b216f4fbcbdbfefa42dc28bbc1c9bc35ad3aa36a9ef8192fd5e7bb09c3b9d3b",
+    "ma":  734,
+    "ban":  "7.1.3",
+    "apk":  "https://github.com/QTruongaccount/wizard/releases/download/v7.1.3/HyperOS_Wizard_7.1.3.apk",
+    "bytes":  205605877,
+    "sha256":  "82f3b57047019f3c0f6fcd3665c6f93129448a177499b70cf7af6f46c103cdfb",
     "ngay":  "28/12/2026",
     "thay_doi":  [
-                     "Theme Việt Hoá OS 3-4, Leica Vibrant và Máy Gập có trung tâm điều khiển và thẻ thông báo kiểu kính viền sáng",
-                     "Dịch hộp thoại xóa bộ hình nền ở Cá nhân hóa",
-                     "Bỏ các theme có Liquid Glass"
+                     "Sửa lỗi icon trên thanh trạng thái bị to ra sau khi nạp và áp dụng theme bằng Áp dụng ngầm",
+                     "Sửa lỗi thông báo \"ADB đã kết nối\" còn kẹt lại sau khi đã ngắt kết nối và tắt gỡ lỗi",
+                     "Nút ngắt trên thông báo nay tắt luôn gỡ lỗi, tránh bị hỏi lại khi đổi Wi-Fi và app ngân hàng không mở",
+                     "Kết nối Shizuku ổn định hơn: bấm ngắt là dừng hẳn, ghép đôi xong tự kết nối cả trên mạng khó dò cổng như điểm phát Wi-Fi",
+                     "Màn sau độc lập: danh sách ứng dụng nền đen AMOLED, dùng tần số quét cao nhất màn sau cho phép (tới 120 Hz)",
+                     "Vẽ lại viền kính của trung tâm điều khiển, thanh độ sáng, âm lượng và thông báo: mảnh, liền và sát theme gốc hơn",
+                     "Thông báo có nền kính tối, chữ trắng, dễ đọc cả trên hình nền sáng; nút X xóa thông báo có màu kính như theme gốc",
+                     "Nền phía sau trung tâm điều khiển và bảng thông báo tối như theme gốc, dễ nhìn hơn khi mở trên nền trắng",
+                     "Icon và nút Bluetooth trong trung tâm điều khiển, thanh âm lượng và bảng 3 chấm chỉnh lại gần theme gốc",
+                     "Giờ trên thông báo hiện tiếng Việt: \"vừa xong\", \"5 phút\", \"2 giờ\" thay cho now, 5m, 2h",
+                     "Phần giao diện có ở mọi theme Việt Hoá: OS 3-4, Leica Vibrant, Máy Gập và Xiaomi Pad"
                  ]
 }
