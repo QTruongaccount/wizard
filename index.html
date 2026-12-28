@@ -59,6 +59,8 @@ h1 small{display:block;margin-top:14px;font-size:clamp(17px,4.6vw,22px);line-hei
 .steps{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:34px}
 .steps .pic{height:250px;border-radius:30px;display:grid;place-items:center;padding:20px;background:radial-gradient(90% 90% at 90% 110%,#ff9a4d,transparent 60%),linear-gradient(160deg,#17206b,#5a5fc4);overflow:hidden}
 .steps .pic>img{max-height:210px;width:auto;filter:drop-shadow(0 14px 22px rgba(3,6,30,.45))}
+.cut{display:block;filter:drop-shadow(0 14px 22px rgba(3,6,30,.45))}
+.cut img{display:block;clip-path:inset(2.38% 0 1.59% round 8.05%/22.6%)}
 .steps h3{font-size:21px;line-height:1.3;margin:18px 0 4px;font-weight:700}
 .steps h3 span{color:#4a4fb4;margin-right:8px}
 .steps p{color:var(--daySub)}
@@ -135,7 +137,7 @@ footer{border-top:1px solid var(--line);padding-block:32px calc(32px + env(safe-
   <ol class="steps">
     <li><div class="pic"><div class="file" aria-hidden="true"><img src="anh/icon.png" alt="" width="52" height="52"><b>HyperOS Wizard</b><small id="fv">Tệp APK</small><i>Cài đặt</i></div></div>
       <h3><span>1</span>Tải về và cài</h3><p>Máy hỏi quyền cài ứng dụng thì cho phép, rồi bấm cài.</p></li>
-    <li><div class="pic"><img src="anh/buoc_ghepdoi.webp" alt="Thẻ Sẵn sàng ghép đôi trong app, WLAN đã kết nối" loading="lazy" width="708" height="252"></div>
+    <li><div class="pic"><span class="cut"><img src="anh/buoc_ghepdoi.webp" alt="Thẻ Sẵn sàng ghép đôi trong app, WLAN đã kết nối" loading="lazy" width="708" height="252"></span></div>
       <h3><span>2</span>Ghép đôi ở tab Shizuku</h3><p>App tự đọc mã trên màn hình và kết nối, không cần cáp.</p></li>
     <li><div class="pic"><img src="anh/buoc_motnhan.webp" alt="Thẻ Tự động Việt hóa với nút Việt hóa bằng một lần nhấn" loading="lazy" width="708" height="546"></div>
       <h3><span>3</span>Bấm “Việt hóa bằng một lần nhấn”</h3><p>Nút ở tab Tiện ích. App tự làm lần lượt 8 bước.</p></li>
