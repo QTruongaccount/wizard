@@ -7,7 +7,7 @@
 <meta name="description" content="Việt hóa HyperOS cho máy Xiaomi, Redmi nội địa. App miễn phí, không cần root, làm ngay trên điện thoại.">
 <meta name="google-site-verification" content="X4PyFTTFREEratWvvQXhdJJPv-FXKI5o6BVnIfyf7nI">
 <meta property="og:title" content="HyperOS Wizard">
-<meta property="og:description" content="Xiaomi/Redmi nội địa giờ có tiếng Việt. Miễn phí, không cần root.">
+<meta property="og:description" content="Việt hóa Xiaomi/Redmi nội địa. Miễn phí, không cần root.">
 <meta property="og:url" content="https://vhxiaomi.vn/">
 <meta property="og:image" content="https://vhxiaomi.vn/anh/icon.png">
 <link rel="canonical" href="https://vhxiaomi.vn/">
@@ -17,181 +17,272 @@
 @font-face{font-family:GSF;src:url(font/gsf_regular.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:GSF;src:url(font/gsf_semibold.woff2) format("woff2");font-weight:600;font-display:swap}
 @font-face{font-family:GSF;src:url(font/gsf_bold.woff2) format("woff2");font-weight:700;font-display:swap}
-:root{color-scheme:dark;--night:#0a1238;--deep:#141c5c;--leaf:#a3dc8d;--ink:#0c2410;--text:#f1f3ff;--sub:#c6cdf2;--line:rgba(198,205,242,.2);--day:#e9ecff;--dayText:#0e1647;--daySub:#454e86}
+:root{color-scheme:dark;--night:#0a1238;--deep:#17206b;--leaf:#a3dc8d;--ink:#0c2410;--sun:#ff9a4d;--text:#f1f3ff;--sub:#c6cdf2;--line:rgba(198,205,242,.2);--day:#e9ecff;--dayText:#0e1647;--daySub:#454e86}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--night);color:var(--text);font:400 17px/1.55 GSF,system-ui,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-.wrap{position:relative;max-width:1120px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
-p{margin:0}
-img{display:block;max-width:100%;height:auto}
+.wrap{position:relative;max-width:1160px;margin-inline:auto;padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
+p{margin:0;text-wrap:pretty}img{display:block;max-width:100%;height:auto}svg{display:block}
 a{color:var(--leaf)}
 :focus-visible{outline:3px solid var(--leaf);outline-offset:4px;border-radius:12px}
 [hidden]{display:none!important}
-h2{font-size:clamp(28px,5.4vw,42px);line-height:1.16;letter-spacing:-.015em;margin:0;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(30px,5.4vw,48px);line-height:1.14;letter-spacing:-.02em;margin:0;font-weight:700;text-wrap:balance}
+/* Phông chữ kéo số 7 dính vào dấu chấm nên tắt kéo chữ ở các chỗ có số bản */
+.get span,#fv,.nk summary{font-kerning:none;letter-spacing:.01em}
 
-/* Số bản (7.1.3): phông chữ kéo số 7 dính vào dấu chấm nên tắt kéo chữ ở các chỗ có số bản */
-.get span,#nv,#fv{font-kerning:none;letter-spacing:.01em}
-/* Mở đầu */
-.sky{position:relative;overflow:hidden;background:radial-gradient(80% 70% at 92% 100%,rgba(255,154,77,.6),transparent 62%),linear-gradient(168deg,#0a1238 0%,#17206b 50%,#4a4fb4 100%)}
-.sky::before{content:"";position:absolute;inset:0;background-image:radial-gradient(1.4px 1.4px at 12% 18%,#fff,transparent),radial-gradient(1.2px 1.2px at 28% 62%,#dfe4ff,transparent),radial-gradient(1.6px 1.6px at 47% 12%,#fff,transparent),radial-gradient(1.1px 1.1px at 63% 44%,#dfe4ff,transparent),radial-gradient(1.5px 1.5px at 81% 22%,#fff,transparent),radial-gradient(1.2px 1.2px at 92% 58%,#dfe4ff,transparent),radial-gradient(1.2px 1.2px at 7% 82%,#fff,transparent),radial-gradient(1.3px 1.3px at 38% 88%,#dfe4ff,transparent)}
-header{display:flex;align-items:center;gap:12px;padding-block:18px;font-weight:600}
-header img{width:46px;height:46px;flex:none;border-radius:14px}
-.hero{display:grid;gap:36px;padding-top:22px}
-h1{font-size:clamp(38px,10.2vw,70px);line-height:1.17;letter-spacing:-.025em;margin:0 0 18px;font-weight:700;text-wrap:balance}
-h1 small{display:block;margin-top:14px;font-size:clamp(17px,4.6vw,22px);line-height:1.4;letter-spacing:0;font-weight:600;color:#ffc27a}
-.lead{color:var(--sub);font-size:19px;max-width:34ch;margin-bottom:26px}
-.get{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:64px;padding:12px 34px;border-radius:32px;background:var(--leaf);color:var(--ink);font-weight:700;font-size:20px;text-decoration:none;transition:border-radius .2s}
-.get svg{width:24px;height:24px;flex:none}
+/* Thanh trên cùng: nút tải hiện ra khi đã cuộn qua nút lớn */
+header{position:fixed;inset:0 0 auto;z-index:9;padding-top:env(safe-area-inset-top);transition:background .25s}
+header .wrap{display:flex;align-items:center;gap:12px;min-height:72px;font-weight:600;white-space:nowrap}
+header img{width:44px;height:44px;flex:none;border-radius:14px}
+header .get{margin-left:auto;min-height:44px;padding:8px 20px;font-size:16px;border-radius:22px;visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s,border-radius .2s}
+header .get svg{width:20px;height:20px}
+@media(max-width:480px){header .get{padding:8px 16px;font-size:15px}header .get svg{display:none}}
+@media(max-width:350px){header .wrap{gap:8px;font-size:14px}header img{width:36px;height:36px}}
+header.cuon{background:rgba(10,18,56,.94)}
+header.cuon .get{visibility:visible;opacity:1}
+
+.get{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:66px;padding:12px 34px;border-radius:33px;background:var(--leaf);color:var(--ink);font-weight:700;font-size:20px;text-decoration:none;white-space:nowrap;transition:border-radius .2s}
+.get svg{width:24px;height:24px;flex:none;fill:currentColor}
 .get:hover{border-radius:18px}
+.nuts{display:flex;flex-wrap:wrap;gap:12px}
+.get.phu{background:rgba(198,205,242,.16);color:var(--text);box-shadow:inset 0 0 0 2px rgba(219,224,255,.55);font-weight:600;padding-inline:26px;font-size:18px}
+@media(max-width:480px){.nuts{gap:8px}.nuts .get{flex:1 1 auto;min-height:58px;padding:10px 14px;gap:8px;font-size:16.5px}.nuts .phu{font-size:15.5px;padding-inline:12px}.nuts .get svg{width:20px;height:20px}.nuts .phu svg{display:none}}
 .get[aria-disabled=true]{background:rgba(198,205,242,.2);color:var(--text);pointer-events:none}
 .get[aria-disabled=true] svg{display:none}
-.meta{color:var(--sub);font-size:15px;margin-top:14px}
-.phone{position:relative;border-radius:44px;padding:9px;background:#05081c;box-shadow:0 0 0 1.5px rgba(198,205,242,.35),0 40px 80px -20px rgba(3,6,30,.75)}
-.phone img{width:100%;border-radius:36px}
-.stage{position:relative;height:430px;display:flex;justify-content:center}
-.stage .phone{position:absolute;top:0;width:236px}
-.stage .back{transform:translate(-68px,54px) rotate(-8deg) scale(.9);filter:brightness(.72)}
-.stage .right{transform:translate(68px,54px) rotate(8deg) scale(.9)}
-.stage .front{transform:none}
 
-/* Bốn bước: nền sáng để hình app nổi lên */
-.day{background:var(--day);color:var(--dayText);padding-block:60px 64px}
-.day .intro{color:var(--daySub);margin-top:12px;font-size:18px}
-.steps{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:34px}
-.steps .pic{height:250px;border-radius:30px;display:grid;place-items:center;padding:20px;background:radial-gradient(90% 90% at 90% 110%,#ff9a4d,transparent 60%),linear-gradient(160deg,#17206b,#5a5fc4);overflow:hidden}
-.steps .pic>img{max-height:210px;width:auto;filter:drop-shadow(0 14px 22px rgba(3,6,30,.45))}
-.cut{display:block;filter:drop-shadow(0 14px 22px rgba(3,6,30,.45))}
-.cut img{display:block;max-height:210px;width:auto;clip-path:inset(2.38% 0 1.59% round 8.05%/22.6%)}
-.steps h3{font-size:21px;line-height:1.3;margin:18px 0 4px;font-weight:700}
-.steps h3 span{color:#4a4fb4;margin-right:8px}
-.steps p{color:var(--daySub)}
-.file{width:100%;max-width:290px;background:#fff;color:var(--dayText);border-radius:24px;padding:18px;display:grid;grid-template-columns:52px 1fr;gap:4px 14px;align-items:center;box-shadow:0 14px 26px rgba(3,6,30,.35)}
-.file img{width:52px;height:52px;border-radius:15px;grid-row:span 2}
-.file b{font-weight:600;line-height:1.2}
-.file small{color:var(--daySub);font-size:14px}
-.file i{font-style:normal;grid-column:1/-1;margin-top:12px;text-align:center;font-weight:600;border-radius:20px;padding:9px;background:var(--leaf);color:var(--ink)}
+/* Mở đầu: trời đêm, đường chân trời hửng sáng */
+.sky{position:relative;overflow:hidden;padding:104px 0 120px;background:radial-gradient(70% 46% at 74% 100%,rgba(255,154,77,.85),rgba(255,154,77,.25) 55%,transparent 78%),linear-gradient(180deg,#0a1238 0%,#17206b 46%,#4d51b8 82%,#8f7cc4 100%)}
+.sao{position:absolute;inset:0 0 30%;background-image:radial-gradient(1.4px 1.4px at 12% 18%,#fff,transparent),radial-gradient(1.2px 1.2px at 28% 62%,#dfe4ff,transparent),radial-gradient(1.8px 1.8px at 47% 12%,#fff,transparent),radial-gradient(1.1px 1.1px at 63% 44%,#dfe4ff,transparent),radial-gradient(1.6px 1.6px at 81% 22%,#fff,transparent),radial-gradient(1.2px 1.2px at 92% 58%,#dfe4ff,transparent),radial-gradient(1.2px 1.2px at 7% 82%,#fff,transparent),radial-gradient(1.3px 1.3px at 38% 34%,#dfe4ff,transparent),radial-gradient(1.5px 1.5px at 55% 70%,#fff,transparent)}
+.doi{position:absolute;left:0;right:0;bottom:-2px;width:100%;height:96px}
+.hero{display:grid;gap:48px}
+h1{font-size:clamp(40px,10.4vw,74px);line-height:1.12;letter-spacing:-.028em;margin:0 0 18px;font-weight:700;text-wrap:balance}
+.chan{font-size:clamp(17px,4.6vw,21px);line-height:1.4;font-weight:600;color:#ffc27a;margin-bottom:20px}
+.lead{color:#dbe0ff;font-size:20px;max-width:32ch;margin-bottom:30px}
+.meta{color:#dbe0ff;font-size:15px;margin-top:16px}
+
+/* Hai điện thoại trước và sau: mọi cỡ tính theo --u, 1/240 bề ngang máy */
+.sosanh{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:540px;width:100%;margin-inline:auto}
+.sosanh figure{margin:0;min-width:0;container-type:inline-size}
+.sosanh figcaption{width:max-content;max-width:100%;margin:0 auto 14px;padding:6px 14px;border-radius:18px;font-weight:700;font-size:clamp(14px,3.9vw,17px);line-height:24px;background:rgba(10,18,56,.55);color:#dbe0ff}
+.sosanh .sau figcaption{background:var(--leaf);color:var(--ink)}
+.kinh{--u:calc(100cqw/240);border:calc(8*var(--u)) solid #05081c;border-radius:calc(38*var(--u));height:calc(500*var(--u));padding:calc(11*var(--u)) calc(9*var(--u)) 0;overflow:hidden;background:#eef0f7;color:#10142b;box-shadow:0 0 0 1.5px rgba(198,205,242,.4),0 24px 50px -18px rgba(3,6,30,.8)}
+.kinh.zh{background:#dfe2ec;font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+.sau .kinh{box-shadow:0 0 0 3px var(--leaf),0 0 54px 2px rgba(163,220,141,.38)}
+.gio{display:flex;justify-content:space-between;align-items:center;font-family:GSF,system-ui,sans-serif;font-weight:600;font-size:calc(11.5*var(--u));line-height:calc(16*var(--u));padding:0 calc(10*var(--u))}
+.cam{width:calc(11*var(--u));height:calc(11*var(--u));border-radius:50%;background:#05081c}
+.ten{font-size:calc(26*var(--u));line-height:calc(34*var(--u));font-weight:700;margin:calc(13*var(--u)) calc(6*var(--u)) calc(9*var(--u))}
+.tim{display:flex;align-items:center;gap:calc(7*var(--u));height:calc(36*var(--u));padding:0 calc(12*var(--u));border-radius:calc(18*var(--u));background:#fff;color:#5d6484;font-size:calc(13*var(--u));white-space:nowrap}
+.zh .tim,.zh .nhom{background:#f1f2f7}
+.tim svg{width:calc(17*var(--u));height:calc(17*var(--u));fill:#5d6484}
+.nhom{background:#fff;border-radius:calc(18*var(--u));margin-top:calc(9*var(--u));padding:calc(4*var(--u)) calc(9*var(--u))}
+.dong{display:flex;align-items:center;gap:calc(9*var(--u));height:calc(43*var(--u));font-size:calc(14.5*var(--u))}
+.dong i{flex:none;width:calc(27*var(--u));height:calc(27*var(--u));border-radius:calc(9*var(--u));display:grid;place-items:center}
+.dong svg{width:calc(16*var(--u));height:calc(16*var(--u));fill:#fff}
+.dong b{font-weight:600;white-space:nowrap}
+
+/* Bốn bước: trời sáng */
+.day{background:var(--day);color:var(--dayText);padding-block:56px 96px}
+.intro{margin-top:12px;font-size:19px}
+.day .intro{color:var(--daySub)}
+.buoc{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:16px}
+.buoc li{display:flex;flex-direction:column;border-radius:36px;padding:26px 24px 0;overflow:hidden;min-height:400px}
+.buoc h3{font-size:25px;line-height:1.24;letter-spacing:-.01em;margin:0 0 8px;font-weight:700;display:flex;gap:12px;align-items:flex-start}
+.buoc h3 span{flex:none;display:grid;place-items:center;width:34px;height:34px;margin-top:-1px;border-radius:50%;font-size:18px;background:var(--dayText);color:#fff}
+.buoc .pic{flex:1;display:grid;place-items:center;padding:26px 0 28px}
+.buoc .pic img{filter:drop-shadow(0 18px 26px rgba(8,14,56,.34));max-height:236px;width:auto}
+.cat{display:block;filter:drop-shadow(0 18px 26px rgba(8,14,56,.34))}
+.buoc .cat img{filter:none;clip-path:inset(2.38% 0 1.59% round 8.05%/22.6%)}
+.b1{background:#fff}.b1 p{color:var(--daySub)}
+.b2{background:#c9d0ff}
+.b3{background:var(--leaf);color:var(--ink)}.b3 h3 span{background:var(--ink)}
+.b4{background:#ffc08a;color:#3a1a05}.b4 h3 span{background:#3a1a05}
+.file{width:min(300px,100%);border-radius:28px;background:var(--deep);color:#fff;padding:18px;box-shadow:0 18px 30px -8px rgba(8,14,56,.45)}
+.file div{display:flex;align-items:center;gap:14px;font-weight:600;line-height:1.35}
+.file div img{width:54px;height:54px;border-radius:17px;filter:none;max-height:none}
+.file small{display:block;font-weight:400;font-size:14px;color:var(--sub)}
+.file>b{display:block;margin-top:16px;height:46px;line-height:46px;border-radius:23px;text-align:center;background:var(--leaf);color:var(--ink)}
+
+/* Trong app có gì: bấm mục nào, điện thoại đó ra trước */
+.app{background:linear-gradient(180deg,var(--night),#1a2378);padding-top:92px;overflow:hidden}
+.app .wrap{display:grid;gap:34px}
+.muc{display:grid;gap:10px;margin-top:28px}
+.muc button{all:unset;box-sizing:border-box;cursor:pointer;display:block;padding:18px 22px;border-radius:26px;color:var(--sub);transition:background .25s,color .25s}
+.muc button:focus-visible{outline:3px solid var(--leaf);outline-offset:2px}
+.muc b{display:block;font-size:21px;line-height:1.3;color:var(--text)}
+.muc button[aria-pressed=true]{background:rgba(198,205,242,.16);color:#e2e6ff}
+.muc button[aria-pressed=true] b{color:var(--leaf)}
+.san{position:relative;height:314px;align-self:end}
+.dt{position:absolute;left:50%;top:0;width:262px;margin-left:-131px;border-radius:44px;padding:9px;background:#05081c;box-shadow:0 0 0 1.5px rgba(198,205,242,.38),0 30px 70px -14px rgba(3,6,30,.8);transition:transform .45s cubic-bezier(.2,.8,.2,1),filter .45s}
+.dt img{width:100%;border-radius:36px}
+.dt:first-child img{margin-top:-18px;clip-path:inset(18px 0 0 round 36px)}
+.dt[data-o="0"]{z-index:3}
+.dt[data-o="1"]{z-index:2;transform:translate(92px,54px) rotate(8deg) scale(.88);filter:brightness(.62)}
+.dt[data-o="2"]{z-index:1;transform:translate(-92px,54px) rotate(-8deg) scale(.88);filter:brightness(.62)}
 
 /* Máy dùng được */
-.fit{padding-block:64px}
-.fit ul{list-style:none;padding:0;margin:30px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-items:end;text-align:center}
-.fit svg{height:120px;width:100%;overflow:visible}
-.fit b{display:block;font-weight:600;margin-top:14px;line-height:1.3}
+.hop{position:relative;background:linear-gradient(180deg,#ffb070,#ffd9b3);color:#3a1a05;padding-block:84px 0;overflow:hidden}
+.hop{text-align:center}
+.hop p{font-size:19px;margin:12px auto 0;max-width:52ch;text-wrap:balance}
+.hop p b{font-weight:700}
+.hop .maymoc{width:108%;max-width:none;margin:40px 0 0 -4%}
 
-/* Bản mới, lưu ý */
-.box{border-top:1px solid var(--line);padding-block:48px}
-.two{display:grid;gap:22px}
-.two>*{min-width:0}
-.box ul{margin:0;padding-left:20px;color:var(--sub)}
-.sha{font-size:13px;color:var(--sub);overflow-wrap:anywhere;margin-top:16px;user-select:all}
-.warn{display:grid;grid-template-columns:44px 1fr;gap:4px 16px;padding-bottom:24px}
-.warn svg{width:44px;height:44px;padding:10px;border-radius:15px;background:rgba(255,208,138,.16);fill:#ffd08a}
-.warn b{font-weight:600;font-size:18px}
-.warn p{color:var(--sub)}
-details{color:var(--sub)}
-summary{cursor:pointer;color:var(--text);font-weight:600;padding-block:12px}
-code{display:block;margin-top:10px;padding:12px 14px;border-radius:12px;background:rgba(6,11,40,.7);color:var(--text);font:400 14px/1.5 ui-monospace,Consolas,monospace;overflow-x:auto;white-space:nowrap}
-footer{border-top:1px solid var(--line);padding-block:32px calc(32px + env(safe-area-inset-bottom));color:var(--sub);font-size:15px;display:grid;gap:10px}
+.box{padding-block:80px;border-bottom:1px solid var(--line)}
+.box ul{margin:0;padding:0;list-style:none;display:grid;gap:16px;font-size:18px}
+.box li{padding-left:34px;position:relative}
+.box li::before{content:"";position:absolute;left:4px;top:.42em;width:14px;height:14px;background:var(--leaf);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.warn{display:grid;grid-template-columns:52px 1fr;gap:16px;margin-bottom:26px}
+.warn svg{width:52px;height:52px;padding:12px;border-radius:18px;background:#ffc27a;fill:#3a1a05}
+.warn b{font-size:19px}.warn p,details{color:var(--sub)}
+details{border-top:1px solid var(--line);padding-block:4px}
+summary{cursor:pointer;color:var(--text);font-weight:600;font-size:18px;padding-block:14px}
+details>div{padding-bottom:18px}
+#nhat-ky{scroll-margin-top:40px}
+.nk details:first-child{border-top:0}
+.nk details[open]{padding-bottom:10px}
+.nk summary{font-size:21px;padding-block:16px}.nk summary small{font-size:15px;font-weight:400;color:var(--sub);margin-left:10px}
+.nk details:first-child summary{color:var(--leaf);padding-top:4px}
+.nk ul{font-size:17px;gap:12px;color:var(--text)}
+code{display:block;margin-top:10px;padding:14px 16px;border-radius:16px;background:rgba(198,205,242,.12);color:var(--text);font-size:14px;overflow-wrap:anywhere}
+.cuoi{padding-block:88px 72px;text-align:center}
+.cuoi img{width:128px;height:128px;border-radius:40px;margin:0 auto 26px;box-shadow:0 0 70px 6px rgba(255,154,77,.45)}
+.cuoi h2{margin-bottom:30px}
+footer{border-top:1px solid var(--line);padding-block:32px max(40px,env(safe-area-inset-bottom));color:var(--sub);font-size:15px;display:grid;gap:8px}
 
-@media(min-width:860px){
-  header{padding-block:26px}
-  .hero{grid-template-columns:1.15fr 1fr;align-items:center;padding-top:0}
-  .hero>div:first-child{padding-bottom:70px}
-  .stage{height:600px}
-  .stage .phone{width:296px}
-  .stage .back{transform:translate(-124px,84px) rotate(-9deg) scale(.9)}
-  .stage .right{transform:translate(124px,84px) rotate(9deg) scale(.9)}
-  .stage .front{transform:translateY(14px)}
-  .day{padding-block:88px}
-  .steps{grid-template-columns:repeat(2,1fr);gap:44px 28px}
-  .steps .pic{height:300px}
-  .steps .pic>img{max-height:250px}
-  .fit{padding-block:92px}
-  .fit svg{height:170px}
-  .two{grid-template-columns:1fr 1.6fr;gap:40px}
-  .hero{column-gap:56px}
-  .box{padding-block:64px}
+@media(min-width:620px){.buoc .pic img{max-height:250px}}
+@media(min-width:900px){
+ .sky{padding:104px 0 150px}.doi{height:150px}
+ .hero{grid-template-columns:1fr 1fr;align-items:center;gap:40px}
+ .sosanh{gap:20px}
+ .day{padding-block:72px 120px}
+ .buoc{grid-template-columns:repeat(12,1fr)}
+ .buoc li{padding:32px 32px 0;min-height:436px}
+ .b1,.b4{grid-column:span 5}.b2,.b3{grid-column:span 7}
+ .app .wrap{grid-template-columns:.9fr 1.1fr;gap:48px}
+ .app .chu{padding-bottom:72px}
+ .muc{margin-inline:-22px 0}
+ .san{height:350px}.dt{width:292px;margin-left:-146px}
+ .dt[data-o="1"]{transform:translate(142px,58px) rotate(9deg) scale(.88)}
+ .dt[data-o="2"]{transform:translate(-142px,58px) rotate(-9deg) scale(.88)}
+ .hop .maymoc{width:min(960px,100%);margin:48px auto 0}
+ .two{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
 }
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:899px){.box h2{margin-bottom:28px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="sky"><div class="wrap">
-  <header><img src="anh/logo.webp" alt="" width="46" height="46">HyperOS Wizard</header>
-  <main class="hero">
-    <div>
-      <h1>Xiaomi/Redmi nội địa giờ có tiếng Việt <small>(Không sử dụng được cho bản Quốc Tế/Chính Hãng)</small></h1>
-      <p class="lead">Cài app, bấm một nút, máy tự chuyển sang tiếng Việt. Miễn phí, không cần root.</p>
-      <a class="get" id="get" aria-disabled="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg><span>Đang xem bản mới nhất…</span></a>
-      <p class="meta" id="meta">Dùng cho HyperOS 3 và HyperOS 4</p>
+<header id="dau"><div class="wrap"><img src="anh/logo.webp" alt="" width="132" height="132">HyperOS Wizard<a class="get" data-tai aria-disabled="true" role="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg><span>Tải bản mới</span></a></div></header>
+
+<main>
+<section class="sky"><div class="sao"></div>
+<svg class="doi" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 62C200 0 380 8 620 52S1080 84 1440 14V150H0Z" fill="#6f6cc9" opacity=".55"/><path d="M0 104C260 40 460 60 720 88S1180 96 1440 62V150H0Z" fill="#a9acf0" opacity=".6"/><path d="M0 132C300 88 560 104 820 122S1240 128 1440 106V150H0Z" fill="#e9ecff"/></svg>
+<div class="wrap hero">
+  <div>
+    <h1>Việt hóa Xiaomi/Redmi nội địa</h1>
+    <p class="chan">(Không sử dụng được cho bản Quốc Tế/Chính Hãng)</p>
+    <p class="lead">Cài app, bấm một nút, máy tự chuyển sang tiếng Việt. Miễn phí, không cần root.</p>
+    <div class="nuts"><a class="get" id="get" data-tai aria-disabled="true" role="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg><span>Đang xem bản mới…</span></a><a class="get phu" href="#nhat-ky"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3a9 9 0 0 0-9 9H1l3.89 3.89.07.14L9 12H6a7 7 0 1 1 2.05 4.95l-1.42 1.42A9 9 0 1 0 13 3zm-1 5v5l4.28 2.54.72-1.21-3.5-2.08V8H12z"/></svg><span>Nhật ký phiên bản</span></a></div>
+    <p class="meta" id="meta">HyperOS 3 và HyperOS 4</p>
+  </div>
+  <div>
+    <div class="sosanh">
+      <figure><figcaption>Chưa Việt hóa</figcaption><div class="kinh zh" lang="zh" role="img" aria-label="Trang Cài đặt trước khi Việt hóa, toàn chữ Trung Quốc"><div aria-hidden="true"><div class="gio"><span>14:20</span><span class="cam"></span><span>5G</span></div><p class="ten">设置</p><div class="tim"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>搜索设置项</div><div class="nhom"><div class="dong"><i style="background:#3f7bff"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8 3 3 3-3a4.237 4.237 0 0 0-6 0zm-4-4 2 2a7.074 7.074 0 0 1 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/></svg></i><b>WLAN</b></div><div class="dong"><i style="background:#2f62e8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.71 7.71 12 2h-1v7.59L6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 11 14.41V22h1l5.71-5.71-4.3-4.29 4.3-4.29zM13 5.83l1.88 1.88L13 9.59V5.83zm1.88 10.46L13 18.17v-3.76l1.88 1.88z"/></svg></i><b>蓝牙</b></div><div class="dong"><i style="background:#2fae5f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 22h20V2z"/></svg></i><b>移动网络</b></div></div><div class="nhom"><div class="dong"><i style="background:#e8503a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zm-6 9a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm3.1-9H8.9V6a3.1 3.1 0 0 1 6.2 0v2z"/></svg></i><b>锁屏</b></div><div class="dong"><i style="background:#f29a1f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12 20 8.69zM12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12z"/></svg></i><b>显示与亮度</b></div><div class="dong"><i style="background:#7a5af0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"/></svg></i><b>声音与触感</b></div><div class="dong"><i style="background:#2fae5f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4z"/></svg></i><b>电池</b></div></div></div></div></figure>
+      <figure class="sau"><figcaption>Đã Việt hóa</figcaption><div class="kinh" role="img" aria-label="Trang Cài đặt sau khi Việt hóa, toàn chữ tiếng Việt"><div aria-hidden="true"><div class="gio"><span>14:20</span><span class="cam"></span><span>5G</span></div><p class="ten">Cài đặt</p><div class="tim"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0a4.5 4.5 0 1 1 0-9 4.5 4.5 0 0 1 0 9z"/></svg>Tìm trong Cài đặt</div><div class="nhom"><div class="dong"><i style="background:#3f7bff"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 9l2 2c4.97-4.97 13.03-4.97 18 0l2-2C16.93 2.93 7.08 2.93 1 9zm8 8 3 3 3-3a4.237 4.237 0 0 0-6 0zm-4-4 2 2a7.074 7.074 0 0 1 10 0l2-2C15.14 9.14 8.87 9.14 5 13z"/></svg></i><b>Wi-Fi</b></div><div class="dong"><i style="background:#2f62e8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.71 7.71 12 2h-1v7.59L6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 11 14.41V22h1l5.71-5.71-4.3-4.29 4.3-4.29zM13 5.83l1.88 1.88L13 9.59V5.83zm1.88 10.46L13 18.17v-3.76l1.88 1.88z"/></svg></i><b>Bluetooth</b></div><div class="dong"><i style="background:#2fae5f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 22h20V2z"/></svg></i><b>Mạng di động</b></div></div><div class="nhom"><div class="dong"><i style="background:#e8503a"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 8h-1V6c0-2.76-2.24-5-5-5S7 3.24 7 6v2H6a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V10a2 2 0 0 0-2-2zm-6 9a2 2 0 1 1 0-4 2 2 0 0 1 0 4zm3.1-9H8.9V6a3.1 3.1 0 0 1 6.2 0v2z"/></svg></i><b>Màn hình khóa</b></div><div class="dong"><i style="background:#f29a1f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12 20 8.69zM12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12z"/></svg></i><b>Màn hình và độ sáng</b></div><div class="dong"><i style="background:#7a5af0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 7.97v8.05A4.5 4.5 0 0 0 16.5 12zM14 3.23v2.06a7 7 0 0 1 0 13.42v2.06a9 9 0 0 0 0-17.54z"/></svg></i><b>Âm thanh và rung</b></div><div class="dong"><i style="background:#2fae5f"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.67 4H14V2h-4v2H8.33C7.6 4 7 4.6 7 5.33v15.33C7 21.4 7.6 22 8.33 22h7.33c.74 0 1.34-.6 1.34-1.33V5.33C17 4.6 16.4 4 15.67 4z"/></svg></i><b>Pin</b></div></div></div></div></figure>
     </div>
-    <div class="stage">
-      <div class="phone back"><img src="anh/app_mtz.webp" width="600" height="1298" alt=""></div>
-      <div class="phone back right"><img src="anh/app_notifix.webp" width="600" height="1298" alt=""></div>
-      <div class="phone front"><img src="anh/app_tienich.webp" width="600" height="1298" alt="Màn hình Tiện ích của app, có nút Việt hóa bằng một lần nhấn"></div>
-    </div>
-  </main>
-</div></div>
+  </div>
+</div></section>
 
 <section class="day"><div class="wrap">
-  <h2>Bốn bước là xong</h2>
+  <h2>4 bước Việt hóa máy</h2>
   <p class="intro">Làm ngay trên điện thoại, cần có Wi-Fi.</p>
-  <ol class="steps">
-    <li><div class="pic"><div class="file" aria-hidden="true"><img src="anh/icon.png" alt="" width="52" height="52"><b>HyperOS Wizard</b><small id="fv">Tệp APK</small><i>Cài đặt</i></div></div>
-      <h3><span>1</span>Tải về và cài</h3><p>Máy hỏi quyền cài ứng dụng thì cho phép, rồi bấm cài.</p></li>
-    <li><div class="pic"><span class="cut"><img src="anh/buoc_ghepdoi.webp" alt="Thẻ Sẵn sàng ghép đôi trong app, WLAN đã kết nối" loading="lazy" width="708" height="252"></span></div>
-      <h3><span>2</span>Ghép đôi ở tab Shizuku</h3><p>App tự đọc mã trên màn hình và kết nối, không cần cáp.</p></li>
-    <li><div class="pic"><img src="anh/buoc_motnhan.webp" alt="Thẻ Tự động Việt hóa với nút Việt hóa bằng một lần nhấn" loading="lazy" width="708" height="546"></div>
-      <h3><span>3</span>Bấm “Việt hóa bằng một lần nhấn”</h3><p>Nút ở tab Tiện ích. App tự làm lần lượt 8 bước.</p></li>
-    <li><div class="pic"><img src="anh/buoc_xong.webp" alt="Bảng Việt hóa xong, xong cả 8 bước" loading="lazy" width="696" height="448"></div>
-      <h3><span>4</span>Khởi động lại máy</h3><p>App đã tự tắt gỡ lỗi để ứng dụng ngân hàng mở được.</p></li>
+  <ol class="buoc">
+    <li class="b1"><h3><span>1</span>Tải về và cài</h3><p>Máy hỏi quyền cài ứng dụng thì cho phép, rồi bấm cài.</p>
+      <div class="pic"><div class="file" aria-hidden="true"><div><img src="anh/logo.webp" alt="" width="132" height="132"><span>HyperOS Wizard<small id="fv">File APK</small></span></div><b>Cài đặt</b></div></div></li>
+    <li class="b2"><h3><span>2</span>Ghép đôi ở tab Shizuku</h3><p>App tự đọc mã trên màn hình và kết nối, không cần cáp.</p>
+      <div class="pic"><span class="cat"><img src="anh/buoc_ghepdoi.webp" alt="Thẻ Sẵn sàng ghép đôi trong app, WLAN đã kết nối" loading="lazy" width="708" height="252"></span></div></li>
+    <li class="b3"><h3><span>3</span>Bấm “Việt hóa bằng một lần nhấn”</h3><p>Nút ở tab Tiện ích. App tự làm lần lượt 8 bước.</p>
+      <div class="pic"><img src="anh/buoc_motnhan.webp" alt="Thẻ Tự động Việt hóa với nút Việt hóa bằng một lần nhấn" loading="lazy" width="708" height="546"></div></li>
+    <li class="b4"><h3><span>4</span>Khởi động lại máy</h3><p>App đã tự tắt gỡ lỗi để ứng dụng ngân hàng mở được.</p>
+      <div class="pic"><img src="anh/buoc_xong.webp" alt="Bảng Việt hóa xong, xong cả 8 bước" loading="lazy" width="696" height="448"></div></li>
   </ol>
 </div></section>
 
-<section class="fit"><div class="wrap">
-  <h2>Dùng cho máy Xiaomi, Redmi, POCO</h2>
-  <ul>
-    <li><svg viewBox="0 0 100 130" aria-hidden="true"><defs><linearGradient id="s" x1="0" y1="0" x2=".5" y2="1"><stop stop-color="#17206b"/><stop offset=".65" stop-color="#5a5fc4"/><stop offset="1" stop-color="#ff9a4d"/></linearGradient></defs><rect x="22" y="6" width="56" height="118" rx="12" fill="url(#s)" stroke="#c6cdf2" stroke-width="3"/><circle cx="50" cy="16" r="2.6" fill="#c6cdf2"/></svg><b>Điện thoại</b></li>
-    <li><svg viewBox="0 0 130 130" aria-hidden="true"><rect x="8" y="12" width="114" height="106" rx="12" fill="url(#s)" stroke="#c6cdf2" stroke-width="3"/><path d="M65 12v106" stroke="#c6cdf2" stroke-width="2" opacity=".6"/></svg><b>Máy gập</b></li>
-    <li><svg viewBox="0 0 160 130" aria-hidden="true"><rect x="4" y="14" width="152" height="102" rx="12" fill="url(#s)" stroke="#c6cdf2" stroke-width="3"/><circle cx="80" cy="21" r="2.4" fill="#c6cdf2"/></svg><b>Máy tính bảng</b></li>
-  </ul>
+<section class="app"><div class="wrap">
+  <div class="chu"><h2>App làm được gì</h2>
+  <div class="muc" id="muc">
+    <button type="button" aria-pressed="true"><b>Tự động Việt hóa</b>Bấm một nút, app tự nạp theme, chuyển máy sang tiếng Việt và bật giữ thông báo.</button>
+    <button type="button" aria-pressed="false"><b>Theme tiếng Việt</b>Có bản thường, bản Leica, bản cho máy gập và bản cho Pad.</button>
+    <button type="button" aria-pressed="false"><b>Giảm thông báo về trễ</b>Giữ Zalo, Messenger, app ngân hàng chạy nền để nhận thông báo.</button>
+  </div></div>
+  <div class="san" id="san">
+    <div class="dt" data-o="0"><img src="anh/app_tienich.webp" alt="Tab Tiện ích của app" loading="lazy" width="600" height="1298"></div>
+    <div class="dt" data-o="1"><img src="anh/app_mtz.webp" alt="Tab MTZ, nơi chọn theme" loading="lazy" width="600" height="1298"></div>
+    <div class="dt" data-o="2"><img src="anh/app_notifix.webp" alt="Tab NotiFix, nơi chọn ứng dụng cần giữ thông báo" loading="lazy" width="600" height="1298"></div>
+  </div>
 </div></section>
 
-<section class="wrap" id="ban-moi" hidden><div class="box two">
-  <h2 id="nv">Có gì mới</h2>
-  <div><ul id="notes"></ul><p class="sha" id="sha"></p></div>
+<section class="hop"><div class="wrap">
+  <h2>Dùng cho máy Xiaomi, Redmi</h2>
+  <p>Điện thoại, máy gập và Xiaomi Pad <b>bản nội địa Trung Quốc</b>, chạy HyperOS 3 hoặc HyperOS 4.</p>
+  <svg class="maymoc" viewBox="90 36 820 360" role="img" aria-label="Xiaomi Pad, máy gập và điện thoại đều hiện ngày giờ bằng tiếng Việt"><defs><linearGradient id="nen" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#17206b"/><stop offset=".6" stop-color="#6a63c6"/><stop offset="1" stop-color="#ff9a4d"/></linearGradient></defs>
+<g transform="translate(190 40)"><rect width="620" height="410" rx="28" fill="#0b1030"/><svg x="5" y="5" width="610" height="400" viewBox="0 0 610 400"><clipPath id="c1"><rect width="610" height="400" rx="23"/></clipPath><g clip-path="url(#c1)"><rect width="620" height="410" fill="url(#nen)"/><path d="M0 303Q155 246 322 299T620 271V410H0Z" fill="#3a3f9e"/><path d="M0 353Q217 295 434 348T620 336V410H0Z" fill="#17206b"/><text x="305.0" y="138" text-anchor="middle" font-size="64" font-weight="700" fill="#fff">14:20</text><text x="305.0" y="177" text-anchor="middle" font-size="23" font-weight="600" fill="#fff">Thứ Ba, 29 tháng 12</text></g></svg></g><g transform="translate(100 156)"><rect width="256" height="270" rx="26" fill="#0b1030"/><svg x="5" y="5" width="246" height="260" viewBox="0 0 246 260"><clipPath id="c2"><rect width="246" height="260" rx="21"/></clipPath><g clip-path="url(#c2)"><rect width="256" height="270" fill="url(#nen)"/><path d="M0 200Q64 162 133 197T256 178V270H0Z" fill="#3a3f9e"/><path d="M0 232Q90 194 179 230T256 221V270H0Z" fill="#17206b"/><text x="123.0" y="90" text-anchor="middle" font-size="42" font-weight="700" fill="#fff">14:20</text><text x="123.0" y="116" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Thứ Ba, 29 tháng 12</text></g></svg><path d="M128 0V270" stroke="#0b1030" stroke-width="2" opacity=".5"/></g><g transform="translate(758 116)"><rect width="142" height="310" rx="24" fill="#0b1030"/><svg x="5" y="5" width="132" height="300" viewBox="0 0 132 300"><clipPath id="c3"><rect width="132" height="300" rx="19"/></clipPath><g clip-path="url(#c3)"><rect width="142" height="310" fill="url(#nen)"/><path d="M0 229Q36 186 74 226T142 205V310H0Z" fill="#3a3f9e"/><path d="M0 267Q50 223 99 264T142 254V310H0Z" fill="#17206b"/><text x="66.0" y="82" text-anchor="middle" font-size="38" font-weight="700" fill="#fff">14:20</text><text x="66.0" y="106" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">Thứ Ba</text><text x="66.0" y="127" text-anchor="middle" font-size="17" font-weight="600" fill="#fff">29 tháng 12</text></g></svg></g></svg>
+</div></section>
+
+<section class="wrap" id="nhat-ky"><div class="box two">
+  <h2>Nhật ký phiên bản</h2>
+  <div class="nk" id="nk"><details data-ban="7.1.6" open><summary>Bản 7.1.6<small>29/12/2026</small></summary><ul><li>Zalo, Messenger và các ứng dụng bạn chọn ở NotiFix cũng được xin HyperOS không đóng băng ban đêm, để thông báo về đúng giờ hơn</li><li>Tự động Việt hóa tự thêm các ứng dụng ngân hàng, Telegram, Grab, Be, Claude, ChatGPT và Google Classroom vào danh sách tối ưu thông báo nếu máy đã cài</li></ul></details><details data-ban="7.1.5"><summary>Bản 7.1.5<small>29/12/2026</small></summary><ul><li>Màn hình phụ dùng được khi không có Wi-Fi: mở một lần lúc có Wi-Fi, sau đó dùng 4G/5G vẫn mở được tới khi khởi động lại máy</li><li>Kết nối lại ADB được bằng dữ liệu di động sau khi đã mở Màn hình phụ một lần</li><li>Sửa icon Bảo mật bị vuông góc trên màn hình chính: theme Việt hóa dùng bộ icon gốc của máy, máy gập và Pad có icon vẽ mới</li></ul></details><details data-ban="7.1.4"><summary>Bản 7.1.4<small>29/12/2026</small></summary><ul><li>Nút mũi tên trên thông báo hết bị nền đen, trong mờ như theme gốc, ở mọi theme Việt hóa</li></ul></details><details data-ban="7.1.3"><summary>Bản 7.1.3<small>28/12/2026</small></summary><ul><li>Sửa lỗi icon trên thanh trạng thái bị to ra sau khi nạp và áp dụng theme bằng Áp dụng ngầm</li><li>Sửa lỗi thông báo "ADB đã kết nối" còn kẹt lại sau khi đã ngắt kết nối và tắt gỡ lỗi</li><li>Nút ngắt trên thông báo tắt luôn gỡ lỗi, tránh bị hỏi lại khi đổi Wi-Fi và app ngân hàng không mở</li><li>Kết nối Shizuku: bấm ngắt là dừng hẳn, ghép đôi xong tự kết nối cả khi dùng điểm phát Wi-Fi</li><li>Màn sau độc lập: danh sách ứng dụng nền đen, dùng tần số quét cao nhất màn sau cho phép (tới 120 Hz)</li><li>Vẽ lại viền của trung tâm điều khiển, thanh độ sáng, âm lượng và thông báo cho gần theme gốc hơn</li><li>Thông báo nền tối, chữ trắng, dễ đọc cả trên hình nền sáng</li><li>Nền phía sau trung tâm điều khiển và bảng thông báo tối như theme gốc</li><li>Chỉnh icon và nút Bluetooth, thanh âm lượng và bảng 3 chấm gần theme gốc hơn</li><li>Giờ trên thông báo hiện tiếng Việt: "vừa xong", "5 phút", "2 giờ"</li><li>Phần giao diện có ở mọi theme Việt hóa, kể cả Xiaomi Pad</li></ul></details><details data-ban="7.1.0"><summary>Bản 7.1.0<small>28/12/2026</small></summary><ul><li>Theme Việt hóa OS 3-4, Leica Vibrant và Máy Gập có trung tâm điều khiển và thẻ thông báo kiểu kính, viền sáng</li><li>Dịch hộp thoại xóa bộ hình nền ở Cá nhân hóa</li><li>Bỏ các theme có Liquid Glass</li></ul></details><details data-ban="7.0.9"><summary>Bản 7.0.9<small>27/12/2026</small></summary><ul><li>Theme có Màn hình luôn bật không còn kẹt ở 95% dù đã áp dụng xong</li><li>ADB bị ngắt lúc tắt màn hình thì app báo đúng và tự kết nối lại</li><li>Theme Việt hóa dịch thêm các câu mở khóa và thông báo sạc ở màn hình khóa</li></ul></details><details data-ban="7.0.8"><summary>Bản 7.0.8<small>27/12/2026</small></summary><ul><li>Nạp được theme nặng hơn, mỗi tệp trong theme tới 300 MB</li></ul></details><details data-ban="7.0.7"><summary>Bản 7.0.7<small>27/12/2026</small></summary><ul><li>Bật Tùy chọn nhà phát triển xong, app mở luôn trang Wireless debugging</li><li>Ghép đôi Shizuku còn 2 bước, không cần bấm Bật thông báo kết nối</li><li>Máy đã Forget ghép đôi thì bấm Kết nối lại, app báo ngay để ghép đôi lại</li></ul></details><details data-ban="7.0.6"><summary>Bản 7.0.6<small>26/12/2026</small></summary><ul><li>Bản công khai đầu tiên của HyperOS Wizard</li></ul></details></div>
 </div></section>
 
 <section class="wrap"><div class="box two">
   <h2>Đọc trước khi cài</h2>
   <div>
     <div class="warn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1 3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg><div><b>Chỉ tải ở vhxiaomi.vn</b><p>Bản bán lại, bản đã sửa hay bản từ link lạ đều không phải của tác giả.</p></div></div>
-    <div class="warn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.99 5.99 0 0 0 0 14a6 6 0 0 0 6 6h13a5 5 0 0 0 .35-9.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/></svg><div><b>Sao lưu dữ liệu quan trọng</b><p>Mỗi bản HyperOS một khác, có tính năng có thể không chạy.</p></div></div>
-    <details><summary>Máy không cho cài thì làm sao?</summary>App làm theo chuẩn Android cũ để giữ được thông báo, nên vài bản Android mới có thể chặn. Khi đó cần cài từ máy tính bằng lệnh:<code>adb install --bypass-low-target-sdk-block "tên file.apk"</code></details>
-    <details><summary>App có lấy dữ liệu của tôi không?</summary>Không. App không dùng SDK quảng cáo hay theo dõi và không gửi dữ liệu cá nhân về máy chủ của tác giả.</details>
+    <div class="warn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.35 10.04A7.49 7.49 0 0 0 12 4C9.11 4 6.6 5.64 5.35 8.04A5.99 5.99 0 0 0 0 14a6 6 0 0 0 6 6h13a5 5 0 0 0 .35-9.96zM14 13v4h-4v-4H7l5-5 5 5h-3z"/></svg><div><b>Sao lưu dữ liệu quan trọng</b><p>Có tính năng có thể không chạy trên một số bản HyperOS.</p></div></div>
+    <details><summary>Máy không cho cài thì làm sao?</summary><div>App dùng SDK cũ (targetSdk 22) nên một số bản Android mới chặn cài. Khi đó cài từ máy tính bằng lệnh:<code>adb install --bypass-low-target-sdk-block "tên file.apk"</code></div></details>
+    <details><summary>App có lấy dữ liệu của tôi không?</summary><div>Không. App không dùng SDK quảng cáo hay theo dõi và không gửi dữ liệu cá nhân về máy chủ của tác giả.</div></details>
+    <details id="ma" hidden><summary>Kiểm tra file tải về có đúng file gốc không?</summary><div>So mã SHA-256 của file APK với mã này:<code id="sha"></code></div></details>
   </div>
 </div></section>
 
+<section class="wrap cuoi"><img src="anh/icon.png" alt="" width="180" height="180" loading="lazy">
+  <h2>Tải HyperOS Wizard</h2>
+  <a class="get" data-tai aria-disabled="true" role="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg><span>Tải bản mới</span></a></section>
+</main>
+
 <div class="wrap"><footer>
   <p>Góp ý, báo lỗi: <a href="https://www.facebook.com/nguyen.quang.truong.32855">Facebook Nguyễn Quang Trường</a></p>
-  <p>Trang này không thuộc Xiaomi. Xiaomi, Redmi, POCO và HyperOS là nhãn hiệu của Xiaomi.</p>
+  <p>Trang này không thuộc Xiaomi. Xiaomi, Redmi và HyperOS là nhãn hiệu của Xiaomi.</p>
   <p>© 2026 Nguyễn Quang Trường</p>
 </footer></div>
 
 <script>
-const $=id=>document.getElementById(id);
+const $=id=>document.getElementById(id),tai=[...document.querySelectorAll('[data-tai]')];
 // Bản mới nhất: đọc capnhat.json, cùng tệp mà app đọc.
-const label=t=>$('get').querySelector('span').textContent=t;
+const label=t=>tai.forEach(a=>a.querySelector('span').textContent=t);
 fetch('capnhat.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(b=>{
   if(!/^https:\/\//.test(b.apk))throw 0;
   const mb=Math.round(b.bytes/1048576)+' MB';
-  label('Tải bản '+b.ban);$('get').href=b.apk;$('get').removeAttribute('aria-disabled');
-  $('meta').textContent=mb+' · HyperOS 3 và HyperOS 4 · đăng ngày '+b.ngay;
-  $('fv').textContent='Bản '+b.ban+' · '+mb;
-  $('nv').textContent='Bản '+b.ban+' có gì mới';
-  (b.thay_doi||[]).forEach(t=>{const li=document.createElement('li');li.textContent=t;$('notes').append(li)});
-  $('sha').textContent='SHA-256 của file APK: '+b.sha256;
-  $('ban-moi').hidden=false;
+  label('Tải bản '+b.ban);tai.forEach(a=>{a.href=b.apk;a.removeAttribute('aria-disabled');a.removeAttribute('role')});
+  $('meta').textContent=mb+', cho HyperOS 3 và HyperOS 4, đăng ngày '+b.ngay;
+  $('fv').textContent='Bản '+b.ban+', '+mb;
+  // Bản vừa đăng mà trang chưa ghi sẵn thì lấy từ capnhat.json, xếp lên đầu nhật ký
+  if(!$('nk').querySelector('[data-ban="'+b.ban+'"]')){
+    const d=document.createElement('details'),s=document.createElement('summary'),n=document.createElement('small'),u=document.createElement('ul');
+    n.textContent=b.ngay;s.append('Bản '+b.ban,n);(b.thay_doi||[]).forEach(t=>{const li=document.createElement('li');li.textContent=t;u.append(li)});
+    d.append(s,u);$('nk').querySelectorAll('[open]').forEach(x=>x.open=false);d.open=true;$('nk').prepend(d);
+  }
+  $('sha').textContent=b.sha256;$('ma').hidden=false;
 }).catch(()=>label('Sắp có bản tải'));
+
+// Nút tải trên thanh đầu trang
+new IntersectionObserver(([e])=>$('dau').classList.toggle('cuon',!e.isIntersecting&&e.boundingClientRect.top<80),{rootMargin:'-72px 0px 0px'}).observe($('get'));
+
+// Trong app có gì: mục được chọn thì điện thoại của nó ra trước
+const nut=[...$('muc').children],may=[...$('san').children];
+nut.forEach((b,i)=>b.addEventListener('click',()=>{
+  nut.forEach((x,j)=>x.setAttribute('aria-pressed',i===j));
+  may.forEach((m,j)=>m.dataset.o=(j-i+3)%3);
+}));
 </script>
 </body>
 </html>
