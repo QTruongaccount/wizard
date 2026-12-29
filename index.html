@@ -31,14 +31,14 @@ h2{font-size:clamp(30px,5.4vw,48px);line-height:1.14;letter-spacing:-.02em;margi
 .get span,#fv,.nk summary{font-kerning:none;letter-spacing:.01em}
 
 /* Thanh trên cùng: nút tải hiện ra khi đã cuộn qua nút lớn */
-header{position:fixed;inset:0 0 auto;z-index:9;padding-top:env(safe-area-inset-top);transition:background .25s}
+header{position:absolute;inset:0 0 auto;z-index:9;padding-top:env(safe-area-inset-top);transition:background .25s}
 header .wrap{display:flex;align-items:center;gap:12px;min-height:72px;font-weight:600;white-space:nowrap}
 header img{width:44px;height:44px;flex:none;border-radius:14px}
 header .get{margin-left:auto;min-height:44px;padding:8px 20px;font-size:16px;border-radius:22px;visibility:hidden;opacity:0;transition:opacity .25s,visibility .25s,border-radius .2s}
 header .get svg{width:20px;height:20px}
 @media(max-width:480px){header .get{padding:8px 16px;font-size:15px}header .get svg{display:none}}
 @media(max-width:350px){header .wrap{gap:8px;font-size:14px}header img{width:36px;height:36px}}
-header.cuon{background:rgba(10,18,56,.94)}
+header.cuon{position:fixed;background:rgba(10,18,56,.94)}
 header.cuon .get{visibility:visible;opacity:1}
 
 .get{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:66px;padding:12px 34px;border-radius:33px;background:var(--leaf);color:var(--ink);font-weight:700;font-size:20px;text-decoration:none;white-space:nowrap;transition:border-radius .2s}
