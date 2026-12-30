@@ -1,1 +1,11 @@
-{"ma":739,"ban":"7.1.7","apk":"https://github.com/QTruongaccount/wizard/releases/download/v7.1.7/HyperOS_Wizard_7.1.7.apk","bytes":205177187,"sha256":"80c6a5a978ae68ec26a0516747b517afcb82f8ce9096570f8e17f2382dcebcde","ngay":"29/12/2026","thay_doi":["Chạy Tự động Việt hóa sẽ tự thêm tối đa 21 ứng dụng đã cài trên máy (Zalo, Messenger, Facebook, Telegram, ứng dụng ngân hàng…) vào Chống đóng băng luôn (có từ bản 7.1.6)"]}
+{
+  "ma": 740,
+  "ban": "7.1.8",
+  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.1.8/HyperOS_Wizard_7.1.8.apk",
+  "bytes": 35733536,
+  "sha256": "d141d99e49f00921bc308e891856e7526d8567e00b396996538b88da8ce538a4",
+  "ngay": "30/12/2026",
+  "thay_doi": [
+    "Thư viện, Thời tiết, Lịch được tải về khi bạn bấm Tải và cài (cần mạng), nên app nhẹ đi nhiều"
+  ]
+}
