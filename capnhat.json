@@ -1,12 +1,14 @@
 {
-  "ma": 741,
-  "ban": "7.1.9",
-  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.1.9/HyperOS_Wizard_7.1.9.apk",
-  "bytes": 35839395,
-  "sha256": "ccc5c5f93ca419f80d3eb884c596c9e38f0700dc19915cb71533aba9d393a840",
-  "ngay": "30/12/2026",
+  "ma": 742,
+  "ban": "7.2.0",
+  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.0/HyperOS_Wizard_7.2.0.apk",
+  "bytes": 35842873,
+  "sha256": "02e65633c41c42bfea00fd9ab778dee3bd7dd4ff6e60a9a0f2dda21ead5d00e5",
+  "ngay": "31/12/2026",
   "thay_doi": [
-    "Theme Việt Hoá và Leica Vibrant chia thành bản OS 3 (giữ Trung tâm điều khiển và thông báo gốc của máy) và bản OS 4 (có viền kính). App tự nhận phiên bản HyperOS và chỉ hiện bản dành cho máy",
-    "Điện thoại và máy gập HyperOS 4 không có Họa tiết nâng cao: thẻ thông báo hết bị đen, chuyển sang xám có viền trắng; nền Trung tâm điều khiển tối hơn để dễ đọc"
+    "Theme Việt Hoá và Leica Vibrant, cả OS 3 và OS 4: dịch thêm hộp thoại gỡ lỗi USB, trạng thái và lỗi ghép đôi Bluetooth, lựa chọn tạm ẩn thông báo nổi",
+    "Theme Việt Hoá OS 3 và Leica Vibrant OS 3: phần trăm pin khi sạc ở màn hình khóa có lại dấu %; dịch thêm \"Mở khóa để xem\", hộp thoại Tiết kiệm pin, câu hỏi thêm ô vào Cài đặt nhanh, quyền truy cập thiết bị USB, cảnh báo máy nóng",
+    "Theme Xiaomi Pad: sửa 9 mục trong Cài đặt còn tiếng Anh khi dùng nền tối",
+    "Tạm ngưng kết nối ADB bằng dữ liệu di động: Shizuku và Màn hình phụ cần Wi-Fi để kết nối"
   ]
 }
