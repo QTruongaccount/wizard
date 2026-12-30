@@ -1,11 +1,12 @@
 {
-  "ma": 740,
-  "ban": "7.1.8",
-  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.1.8/HyperOS_Wizard_7.1.8.apk",
-  "bytes": 35733536,
-  "sha256": "d141d99e49f00921bc308e891856e7526d8567e00b396996538b88da8ce538a4",
+  "ma": 741,
+  "ban": "7.1.9",
+  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.1.9/HyperOS_Wizard_7.1.9.apk",
+  "bytes": 35839395,
+  "sha256": "ccc5c5f93ca419f80d3eb884c596c9e38f0700dc19915cb71533aba9d393a840",
   "ngay": "30/12/2026",
   "thay_doi": [
-    "Thư viện, Thời tiết, Lịch được tải về khi bạn bấm Tải và cài (cần mạng), nên app nhẹ đi nhiều"
+    "Theme Việt Hoá và Leica Vibrant chia thành bản OS 3 (giữ Trung tâm điều khiển và thông báo gốc của máy) và bản OS 4 (có viền kính). App tự nhận phiên bản HyperOS và chỉ hiện bản dành cho máy",
+    "Điện thoại và máy gập HyperOS 4 không có Họa tiết nâng cao: thẻ thông báo hết bị đen, chuyển sang xám có viền trắng; nền Trung tâm điều khiển tối hơn để dễ đọc"
   ]
 }
