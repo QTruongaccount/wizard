@@ -1,12 +1,13 @@
 {
-  "ma": 746,
+  "ma": 747,
   "ban": "7.2.4",
   "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.4/HyperOS_Wizard_7.2.4.apk",
-  "bytes": 36805721,
-  "sha256": "8494863308fdbc69d30b986863b02069cce23a281a8735525892daa1026f0a46",
+  "bytes": 36858943,
+  "sha256": "123accf505ecfaeb7027b591a1509d962169d2120c02e309164622fc306bfca2",
   "ngay": "01/01/2027",
   "thay_doi": [
     "Vẽ lại viền sáng: thẻ thông báo, các nút, Trung tâm điều khiển, bảng và thanh âm lượng",
+    "Nút thu gọn nhóm thông báo: hết bị to khi bật Họa tiết nâng cao, có viền sáng",
     "Thông báo hiện lên khi chơi game, xem video toàn màn hình: nền sáng ra nền sáng, nền tối ra nền tối, có viền",
     "Máy HyperOS 3: theme có viền kính ở Trung tâm điều khiển, thông báo và âm lượng như HyperOS 4",
     "Bảng âm lượng to: kiểu kính mới, kín và rõ hơn, dễ kéo hơn, cả nền sáng và nền tối",
