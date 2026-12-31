@@ -1,12 +1,12 @@
 {
-  "ma": 743,
-  "ban": "7.2.1",
-  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.1/HyperOS_Wizard_7.2.1.apk",
-  "bytes": 35846035,
-  "sha256": "15344ad5864cbc2c1fa895cf0d1576202302dc27662eded2ed77cf0edf42c3f7",
+  "ma": 744,
+  "ban": "7.2.2",
+  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.2/HyperOS_Wizard_7.2.2.apk",
+  "bytes": 35845283,
+  "sha256": "17b01c4899198cc055556ef1b3c37899726d7d1c4c921558cf440b542376c563",
   "ngay": "31/12/2026",
   "thay_doi": [
-    "Máy HyperOS 4 không có Họa tiết nâng cao: thẻ thông báo ở nền sáng sáng hơn, dễ nhìn hơn",
-    "Nạp và áp dụng theme: có bảng giữa màn hình báo tiến độ, xong thì nhắc ngắt kết nối, tắt gỡ lỗi và khởi động lại máy"
+    "Máy HyperOS 4 tắt hoặc không có Họa tiết nâng cao: thẻ thông báo ở nền sáng là thẻ trắng có viền, chữ đen",
+    "Bảng âm lượng lớn trong hơn"
   ]
 }
