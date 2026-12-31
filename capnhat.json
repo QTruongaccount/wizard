@@ -1,18 +1,18 @@
 {
-  "ma": 745,
-  "ban": "7.2.3",
-  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.3/HyperOS_Wizard_7.2.3.apk",
-  "bytes": 36134683,
-  "sha256": "3b29247c514a2d7f9d1e332a0481bc4a10694b990eacba9e929d06b7a3775cd3",
-  "ngay": "31/12/2026",
+  "ma": 746,
+  "ban": "7.2.4",
+  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.4/HyperOS_Wizard_7.2.4.apk",
+  "bytes": 36805721,
+  "sha256": "8494863308fdbc69d30b986863b02069cce23a281a8735525892daa1026f0a46",
+  "ngay": "01/01/2027",
   "thay_doi": [
-    "Sửa bảng nhắc khởi động lại máy bị kẹt ở 1 giây",
-    "Pad, máy gập: thanh tab bên trái không còn bị thanh trạng thái che",
-    "Giao diện app: thanh tab rõ chữ hơn, không còn cắt chữ khi dùng cỡ chữ lớn",
-    "Máy bật Họa tiết nâng cao: thẻ thông báo đổi theo nền sáng, nền tối, trong hơn và bớt nháy khi ấn giữ rồi thả",
-    "Bảng âm lượng trong hơn",
-    "Nút Tắt, Cài đặt khác, nút X và mũi tên trên thông báo rõ hơn trên mọi hình nền",
-    "Pad, máy gập: icon Bảo mật về mặc định",
-    "Theme Pad: dịch thêm 6 câu ở trang Màn hình khóa"
+    "Vẽ lại viền sáng: thẻ thông báo, các nút, Trung tâm điều khiển, bảng và thanh âm lượng",
+    "Thông báo hiện lên khi chơi game, xem video toàn màn hình: nền sáng ra nền sáng, nền tối ra nền tối, có viền",
+    "Máy HyperOS 3: theme có viền kính ở Trung tâm điều khiển, thông báo và âm lượng như HyperOS 4",
+    "Bảng âm lượng to: kiểu kính mới, kín và rõ hơn, dễ kéo hơn, cả nền sáng và nền tối",
+    "Máy bật Họa tiết nâng cao, nền sáng: thẻ thông báo sáng và trong hơn, không còn xám đi trên hình nền tối",
+    "Thẻ đang tải, cập nhật app ở nền sáng: icon nền trắng không còn bị chìm",
+    "Thẻ đang tải, cập nhật app ở nền tối: không còn đen, cùng màu với các thông báo khác",
+    "Cài đặt: dịch thêm mục chạm đúp Màn hình chính để tắt màn hình, Khởi chạy Camera và Làm sạch loa"
   ]
 }
