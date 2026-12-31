@@ -1,12 +1,18 @@
 {
-  "ma": 744,
-  "ban": "7.2.2",
-  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.2/HyperOS_Wizard_7.2.2.apk",
-  "bytes": 35845283,
-  "sha256": "17b01c4899198cc055556ef1b3c37899726d7d1c4c921558cf440b542376c563",
+  "ma": 745,
+  "ban": "7.2.3",
+  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.3/HyperOS_Wizard_7.2.3.apk",
+  "bytes": 36134683,
+  "sha256": "3b29247c514a2d7f9d1e332a0481bc4a10694b990eacba9e929d06b7a3775cd3",
   "ngay": "31/12/2026",
   "thay_doi": [
-    "Máy HyperOS 4 tắt hoặc không có Họa tiết nâng cao: thẻ thông báo ở nền sáng là thẻ trắng có viền, chữ đen",
-    "Bảng âm lượng lớn trong hơn"
+    "Sửa bảng nhắc khởi động lại máy bị kẹt ở 1 giây",
+    "Pad, máy gập: thanh tab bên trái không còn bị thanh trạng thái che",
+    "Giao diện app: thanh tab rõ chữ hơn, không còn cắt chữ khi dùng cỡ chữ lớn",
+    "Máy bật Họa tiết nâng cao: thẻ thông báo đổi theo nền sáng, nền tối, trong hơn và bớt nháy khi ấn giữ rồi thả",
+    "Bảng âm lượng trong hơn",
+    "Nút Tắt, Cài đặt khác, nút X và mũi tên trên thông báo rõ hơn trên mọi hình nền",
+    "Pad, máy gập: icon Bảo mật về mặc định",
+    "Theme Pad: dịch thêm 6 câu ở trang Màn hình khóa"
   ]
 }
