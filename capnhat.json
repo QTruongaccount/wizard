@@ -1,12 +1,13 @@
 {
-  "ma": 748,
+  "ma": 749,
   "ban": "7.2.5",
   "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.5/HyperOS_Wizard_7.2.5.apk",
-  "bytes": 36463029,
-  "sha256": "b0589d2ae7925ae6baa49531f83d1d0676de7face0b06b3098057387e7a20304",
+  "bytes": 36129496,
+  "sha256": "5e9d974fed5967787dd0afef38522ae72a21522c9e0c57907040e44cce73ed55",
   "ngay": "01/01/2027",
   "thay_doi": [
-    "Trung tâm điều khiển: viền sáng mềm hơn, gần giống bản gốc, cả nền sáng và nền tối",
+    "Viền sáng mềm và dịu hơn, gần giống bản gốc: thông báo, Trung tâm điều khiển, bảng và thanh âm lượng, các nút tròn",
+    "Bảng âm lượng to: các thanh kéo bên trong có viền sáng",
     "Nút thu gọn nhóm thông báo: hết vệt sáng thừa trong nút"
   ]
 }
