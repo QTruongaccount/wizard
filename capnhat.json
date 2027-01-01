@@ -1,12 +1,11 @@
 {
-  "ma": 756,
+  "ma": 757,
   "ban": "7.2.7",
   "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.7/HyperOS_Wizard_7.2.7.apk",
-  "bytes": 36412696,
-  "sha256": "4b8f82c924219a23f9b06eb7bbc56aed5b12a6e7f940397a7f03f4887f21fbf0",
+  "bytes": 36412706,
+  "sha256": "75a1d7889f74606264087328069340ba10156fa9e0da19a20631b6c5f56647c1",
   "ngay": "02/01/2027",
   "thay_doi": [
-    "Nền tối, bật Họa tiết nâng cao: thẻ thông báo sáng hơn một chút, tách khỏi nền rõ hơn (theme Việt hóa, máy gập, Pad)",
-    "Theme Leica Vibrant giữ nguyên màu thẻ thông báo như bản trước"
+    "Nền tối, bật Họa tiết nâng cao: thẻ thông báo sáng hơn một chút, tách khỏi nền rõ hơn, cho tất cả theme có sẵn"
   ]
 }
