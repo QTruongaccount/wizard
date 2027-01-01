@@ -1,19 +1,12 @@
 {
-  "ma": 747,
-  "ban": "7.2.4",
-  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.4/HyperOS_Wizard_7.2.4.apk",
-  "bytes": 36858943,
-  "sha256": "123accf505ecfaeb7027b591a1509d962169d2120c02e309164622fc306bfca2",
+  "ma": 748,
+  "ban": "7.2.5",
+  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.5/HyperOS_Wizard_7.2.5.apk",
+  "bytes": 36463029,
+  "sha256": "b0589d2ae7925ae6baa49531f83d1d0676de7face0b06b3098057387e7a20304",
   "ngay": "01/01/2027",
   "thay_doi": [
-    "Vẽ lại viền sáng: thẻ thông báo, các nút, Trung tâm điều khiển, bảng và thanh âm lượng",
-    "Nút thu gọn nhóm thông báo: hết bị to khi bật Họa tiết nâng cao, có viền sáng",
-    "Thông báo hiện lên khi chơi game, xem video toàn màn hình: nền sáng ra nền sáng, nền tối ra nền tối, có viền",
-    "Máy HyperOS 3: theme có viền kính ở Trung tâm điều khiển, thông báo và âm lượng như HyperOS 4",
-    "Bảng âm lượng to: kiểu kính mới, kín và rõ hơn, dễ kéo hơn, cả nền sáng và nền tối",
-    "Máy bật Họa tiết nâng cao, nền sáng: thẻ thông báo sáng và trong hơn, không còn xám đi trên hình nền tối",
-    "Thẻ đang tải, cập nhật app ở nền sáng: icon nền trắng không còn bị chìm",
-    "Thẻ đang tải, cập nhật app ở nền tối: không còn đen, cùng màu với các thông báo khác",
-    "Cài đặt: dịch thêm mục chạm đúp Màn hình chính để tắt màn hình, Khởi chạy Camera và Làm sạch loa"
+    "Trung tâm điều khiển: viền sáng mềm hơn, gần giống bản gốc, cả nền sáng và nền tối",
+    "Nút thu gọn nhóm thông báo: hết vệt sáng thừa trong nút"
   ]
 }
