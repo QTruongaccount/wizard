@@ -1,13 +1,14 @@
 {
-  "ma": 749,
-  "ban": "7.2.5",
-  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.5/HyperOS_Wizard_7.2.5.apk",
-  "bytes": 36129496,
-  "sha256": "5e9d974fed5967787dd0afef38522ae72a21522c9e0c57907040e44cce73ed55",
+  "ma": 755,
+  "ban": "7.2.6",
+  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.6/HyperOS_Wizard_7.2.6.apk",
+  "bytes": 36412745,
+  "sha256": "c3301e8360ad6bc9ca1b3e32d291744a11643f494d2a6c7f199efea92686bbac",
   "ngay": "01/01/2027",
   "thay_doi": [
-    "Viền sáng mềm và dịu hơn, gần giống bản gốc: thông báo, Trung tâm điều khiển, bảng và thanh âm lượng, các nút tròn",
-    "Bảng âm lượng to: các thanh kéo bên trong có viền sáng",
-    "Nút thu gọn nhóm thông báo: hết vệt sáng thừa trong nút"
+    "Thẻ thông báo bỏ viền sáng, nút mũi tên thu gọn nhóm về đúng cỡ gốc",
+    "Nền tối, tắt Họa tiết nâng cao: sửa lỗi thẻ thông báo bị nháy khi ấn giữ rồi thả",
+    "Trung tâm điều khiển, thanh âm lượng, nút Tắt, Cài đặt khác và nút X: viền sáng trở lại như bản 7.2.3, mượt hơn, hết răng cưa",
+    "Bảng âm lượng to: viền mượt hơn, các thanh kéo có viền sáng dịu hơn bản trước"
   ]
 }
