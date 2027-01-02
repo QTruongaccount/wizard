@@ -1,12 +1,13 @@
 {
-  "ma": 758,
-  "ban": "7.2.8",
-  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.8/HyperOS_Wizard_7.2.8.apk",
-  "bytes": 36541040,
-  "sha256": "4f2c21b18c464b8df0359db4358ba852666bca1f0116546e8035f9b231b1b266",
+  "ma": 759,
+  "ban": "7.2.9",
+  "apk": "https://github.com/QTruongaccount/wizard/releases/download/v7.2.9/HyperOS_Wizard_7.2.9.apk",
+  "bytes": 36298459,
+  "sha256": "a82d26a8093432c360f334d6e14fd27e7ca6ea3a8ebeff42805bbe856ed1e9c1",
   "ngay": "03/01/2027",
   "thay_doi": [
-    "Thẻ thông báo có lại vệt sáng, góc tròn và độ sáng gần giống theme gốc, cho tất cả theme có sẵn",
-    "Nút mũi tên thu gọn nhóm vẫn đúng cỡ gốc"
+    "Bật Họa tiết nâng cao: thẻ ở Màn hình khóa và bảng thông báo trong hơn, gần giống theme gốc; nền sáng dùng thẻ kính như nền tối",
+    "Nút mũi tên thu gọn nhóm trong như kính",
+    "Tắt Họa tiết nâng cao: thẻ thông báo không viền, màu như theme gốc"
   ]
 }
